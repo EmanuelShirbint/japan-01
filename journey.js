@@ -67,7 +67,8 @@ function mountains(){
  content.innerHTML='<div class="heading"><h2>'+(en?'Five sacred mountains':'Пять священных гор')+'</h2></div><div class="gallery">'+summits.map(([title,j,n],i)=>`<a href="${byDay(n)}">${photo(days[n][5])}<div class="body"><small>${fmt(n)} · ${elevation(i)}</small><h3>${title} <span lang="ja">${j}</span></h3><p>${days[n][2]}</p><b>${en?'View day':'Открыть день'}</b></div></a>`).join('')+'</div>'
 }
 function mapView(k){
- const [name,,,day]=points[k]
+ const [name,,,first]=points[k]
+ const day=days[index][6]===k?index:first
  const origin=en?'Start / finish':'Старт / финиш'
  const label=(s,i)=>i===11?s+' · '+origin:(i+1)+' · '+s
  const positions=[[88,267],[399,313],[309,226,'start'],[345,154,'start'],[225,207],[174,79],[74,218],[158,273],[428,20],[562,102,'start'],[507,269],[600,134]]
@@ -144,7 +145,7 @@ const names=['Kyoto','Mount Fuji','Kiso & Ontake','Tateyama','Shirakawa-go','Kan
 const enRanges=['15–19 July','19–22 July','22–24 July','25–26 July','27–28 July','28 July – 4 August','29–30 July','1–2 August','4–6 and 9 August','6–9 August','10–11 August','15 July and 11 August']
 const enPhotos=['Kyoto · Fushimi Inari','Mount Fuji','Ontake crater lake','Tateyama · Murodo','Shirakawa-go','Dewa Sanzan · Haguro','Hakusan · Gozengamine','Dewa Sanzan · Gassan','Kiso-Fukushima','Omachi · Northern Alps','Kanazawa','Eiheiji','Near Tsuruoka','Dewa Sanzan · Yudono','Tokyo · Asakusa','Narita Airport']
 const enSummits=['Mount Fuji','Mount Ontake','Tateyama','Hakusan','Mount Gassan']
-const labels=['Daily itinerary','Five mountains','Map','Five sacred mountains','Japan','15 July – 11 August 2027','Japan 01 · Guest view','Itinerary subject to change. Route illustrations generated with AI, flag photos are real.','Who is travelling','I’m Emanuel. To Kilimanjaro, Breithorn and Marmolada I carried the flag of a multiple sclerosis centre, for those who cannot climb themselves.','Among the yamabushi, Japan’s mountain ascetics, the ascent is called 入峰, “entering the mountain”. That is why I am going: five sacred mountains, temples, meditation and prayer. Last come the three mountains of Dewa Sanzan: the present, death and rebirth.','A climber comes back with a summit. A pilgrim comes back changed.']
+const labels=['Daily itinerary','Five mountains','Map','Five sacred mountains','Japan','15 July – 11 August 2027','Japan 01 · Guest view','Itinerary subject to change. Route illustrations generated with AI, flag photos are real.','Who is travelling','I’m Emanuel. I carried the flag of a multiple sclerosis centre up Kilimanjaro, Breithorn and Marmolada, on behalf of those who cannot climb themselves.','Among the yamabushi, Japan’s mountain ascetics, the ascent is called 入峰, “entering the mountain”. That is why I am going: five sacred mountains, temples, meditation and prayer. Last come the three mountains of Dewa Sanzan: the present, death and rebirth.','A climber comes back with a summit.\nA pilgrim comes back changed.']
 const langNodes=['#itin','#peaks','#atlas','.kicker','h1','.dates','footer span:first-child','footer span:last-child','.about h2','#who1','#who2','#who3'].map(q=>Array.from(document.querySelector(q).childNodes).find(n=>n.nodeType===3&&n.textContent.trim()))
 const ruLabels=langNodes.map(x=>x.nodeValue)
 const pref='japan01.language'
