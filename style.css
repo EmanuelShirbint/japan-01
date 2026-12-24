@@ -123,8 +123,7 @@ footer{padding:24px 0 35px;gap:10px;flex-wrap:wrap}
 .shots{display:grid;grid-template-columns:1fr 1fr;gap:3px}
 .shots figure{margin:0;position:relative}
 .shots img{width:100%;height:100%;object-fit:cover;display:block}
-.shots figcaption{position:absolute;left:10px;top:10px;background:#132c40cc;color:white;font-size:.8rem;border-radius:6px;padding:3px 8px}
 .who{padding:clamp(21px,3vw,36px);align-self:center}
 .who p{margin:12px 0 0}
 @media(max-width:990px){.about{display:block}.shots img{height:auto}}
-@media(max-width:550px){.about h2{font-size:1.34rem}.shots figcaption{left:7px;top:7px;font-size:.75rem}}
+@media(max-width:550px){.about h2{font-size:1.34rem}}
