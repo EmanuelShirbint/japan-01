@@ -1,0 +1,121 @@
+:root{--ink:#17324a;--red:#c23f2c;--line:#dfe4e7;--muted:#526578;--cream:#fff2df}
+*{box-sizing:border-box}
+body{font:16px/1.5 -apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif;background:#f7f8fa;color:var(--ink);margin:0}
+button,a{color:inherit;font:inherit;text-decoration:none;cursor:pointer;transition:color .18s,background .18s}
+button{background:white;border:1px solid var(--line);padding:0}
+button:disabled{cursor:default;opacity:.4}
+a:focus-visible,button:focus-visible{outline:3px solid #4075ab;outline-offset:-3px}
+h1,h2,h3,p{margin:0}
+svg:not(.geo){width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.frame{width:min(92%,1210px);margin-inline:auto}
+header{background:white;border-bottom:1px solid var(--line)}
+.top,.logo,nav,nav a,.hero,.dates,h1,.heading,.pager,.pager button,.city,.links,footer{display:flex;align-items:center}
+.top,.heading,footer{justify-content:space-between}
+.top{height:76px}
+.logo{gap:11px;font-weight:720;letter-spacing:-.8px;font-size:1.4rem}
+.logo img{width:44px}
+
+.pager button:not(:disabled):hover{background:#fef2ee;color:var(--red)}
+nav{gap:50px;height:100%}
+nav a{position:relative;height:100%;font-weight:500;color:var(--muted)}
+nav a:hover,nav a[aria-current]{color:var(--red)}
+nav a[aria-current]:after{content:'';position:absolute;bottom:-1px;height:3px;left:0;right:0;background:var(--red)}
+.hero{position:relative;isolation:isolate;border-radius:21px;background:var(--cream);overflow:hidden;margin-top:26px;width:100%;height:clamp(215px,21.9vw,288px);padding:0 4.4%}
+.hero:before,.hero:after{position:absolute;content:'';inset:0;z-index:-1}
+
+.hero:before{left:26%;background:url(fuji.webp) center 12% / cover no-repeat}
+.hero:after{background:linear-gradient(90deg,#fff5e5 26%,#fff5e5d9 34%,transparent 53%)}
+@media(max-width:560px){.hero:before{left:30%}.hero:after{background:linear-gradient(90deg,#fff5e5 30%,#fff5e5df 39%,transparent 56%)}.hero h1{font-size:clamp(2rem,10.5vw,2.65rem)}}
+@media(max-width:365px){.hero:before{left:34%}.hero:after{background:linear-gradient(90deg,#fff5e5 34%,#fff5e5da 42%,transparent 57%)}}
+
+
+.kicker,.meta,.body small{color:#ae3526;font-size:.84rem;font-weight:650;letter-spacing:1.8px;text-transform:uppercase}
+h1{font:700 clamp(3.6rem,6.6vw,5.6rem)/1.1 Georgia,'Times New Roman',serif;letter-spacing:-3px;margin:6px 0 15px;gap:19px}
+h1 span{font:700 1.2rem/1.2 serif;letter-spacing:0;border:2px solid #c14732;border-radius:4px;color:#c14732;writing-mode:vertical-rl;padding:2px;transform:rotate(4deg)}
+.dates{gap:9px;font-size:1.05rem}
+.heading{gap:8px;margin:30px 0 18px}
+h2,h3{font-size:1.72rem;line-height:1.2;font-weight:660;letter-spacing:-.7px}
+.pager{gap:8px;font-size:.93rem;color:var(--muted)}
+.pager span{margin-right:10px}
+.pager button{width:37px;height:37px;border-radius:10px;justify-content:center}
+.rail{display:flex;align-items:center;gap:9px;position:relative;overflow-x:auto;scrollbar-width:thin;scrollbar-color:#cdd8e2 transparent;padding-bottom:10px;scroll-snap-type:x proximity}
+.rail a{flex:none;white-space:nowrap;display:grid;text-align:center;background:white;min-width:82px;padding:10px 12px;border:1px solid var(--line);border-radius:12px;scroll-snap-align:center;gap:2px}
+.rail span{font-size:.86rem;color:var(--muted);text-transform:capitalize}
+.rail strong{font-weight:600;white-space:nowrap}
+.rail a:hover{border-color:var(--red)}
+.rail a[aria-current]{background:#d24331;color:white;border-color:#d24331}
+.rail a[aria-current] span{color:white}
+.story,.gallery a,.map{background:white;border:1px solid var(--line);border-radius:18px;overflow:hidden}
+.story{display:grid;grid-template-columns:44% 56%;margin-top:10px;align-items:center}
+.image{aspect-ratio:1.52;background:url(travel.webp) no-repeat;background-size:203% 304%;position:relative}
+.p0{background-position:0.6% .4%}.p1{background-position:99.5% .4%}.p2{background-position:.5% 50%}.p3{background-position:99.5% 50%}.p4{background-position:.5% 99.6%}.p5{background-position:99.5% 99.6%}
+.storycopy{padding:clamp(22px,3vw,45px)}
+.storycopy h2{font:700 clamp(1.9rem,2.85vw,2.6rem)/1.12 Georgia,'Times New Roman',serif;margin:10px 0 13px;letter-spacing:-.85px}
+.city{gap:6px;color:#485d71;font-size:.94rem;font-weight:550}
+.city svg{color:var(--red)}
+p{font-size:1.06rem;line-height:1.6;color:#425467;margin:15px 0 20px}
+.links{gap:22px;flex-wrap:wrap}
+.links a,.gallery b,.body a{font-size:.94rem;color:var(--red);font-weight:600}
+.links a:hover,.body a:hover,.gallery a:hover b{text-decoration:underline}
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.gallery a{display:flex;flex-direction:column}
+.gallery .body{display:flex;flex-direction:column;flex:1}
+.gallery a:hover{box-shadow:0 3px 16px #12324912;border-color:#c5d2dc}
+.body{padding:23px}
+.body b{margin-top:auto}
+.body small{letter-spacing:1px}
+.body h3{margin:6px 0 0}
+.body h3 span{font-size:1.08rem;color:#728292;font-weight:450;letter-spacing:2px;margin-left:6px}
+.body p{font-size:1rem}
+.map{display:grid;grid-template-columns:67% 33%}
+.selected{border-left:1px solid var(--line)}
+.geo{width:100%;background:#dfedf5;display:block}
+.land{fill:#fffbf0;stroke:#b3cbc8;stroke-width:1.3}
+.lake{fill:#dfedf5}
+.geo text{text-anchor:middle;fill:var(--ink);font-size:16px;font-weight:600;paint-order:stroke;stroke:#fffbf0;stroke-width:4px;stroke-linejoin:round}
+.geo .water{font:italic 16px Georgia;fill:#4a7591;stroke:none}
+.geo circle{fill:var(--ink);stroke:white;stroke-width:3}
+.geo .highlight circle,.geo a:hover circle{fill:#d74232}
+.geo .highlight text{fill:var(--red)}
+.track{fill:none;stroke:#d04532;stroke-width:2.7;stroke-linecap:round;stroke-dasharray:5 6}
+.stations{padding:20px;display:flex;gap:8px;flex-wrap:wrap}
+.stations a{padding:7px 12px;border-radius:12px;border:1px solid var(--line);font-size:.91rem}
+.stations .chosen{color:white;background:var(--ink);border-color:var(--ink)}
+.caption,footer{font-size:.9rem;color:var(--muted)}
+footer{padding:24px 0 35px;gap:10px;flex-wrap:wrap}
+@media(max-width:990px){.story{grid-template-columns:42% 58%}.story .image{border-radius:12px;margin:0 0 0 16px}.gallery{grid-template-columns:1fr 1fr}.map{grid-template-columns:60% 40%}.body{padding:18px}nav{gap:23px}}
+@media(max-width:770px){.top{height:auto;flex-wrap:wrap;padding-top:12px;gap:6px}.logo{font-size:1.22rem}.logo img{width:38px}nav{order:3;width:100%;justify-content:space-around;height:43px}.hero{height:178px;margin-top:16px}.story,.map{display:block}.story .image{margin:0;border-radius:0}.storycopy{padding:21px}.rail{gap:7px;scrollbar-width:none}.rail a{min-width:74px;padding:8px 10px}.heading{margin:22px 0 15px}.gallery{gap:12px}.pager span{display:none}.selected{border-left:none;border-top:1px solid var(--line);display:grid;grid-template-columns:40% 60%;align-items:center}.selected .image{margin-left:12px;border-radius:10px}.stations{gap:5px;padding:14px}.stations a{font-size:.875rem}.dates{font-size:.95rem}.kicker{letter-spacing:1px}.dates svg{display:none}h1{font-size:3.4rem;gap:8px}}
+@media(max-width:550px){.frame{width:93%}.hero{height:148px;border-radius:14px}.dates{font-size:.9rem;max-width:134px;line-height:1.4}.kicker{font-size:.79rem;text-transform:none;letter-spacing:0}h1{font-size:2.65rem;letter-spacing:-1.2px;margin:2px 0 7px}h1 span{display:none}.heading h2{font-size:1.34rem}.pager{gap:6px}.pager button{height:35px;width:35px}.rail a{min-width:68px;padding:7px}.rail strong{font-size:.93rem}.story{margin-top:4px}.gallery,.selected{display:block}.gallery a{margin-bottom:16px}.selected .image{display:none}.storycopy h2{font-size:1.8rem}.meta{font-size:.8rem;letter-spacing:1px}.storycopy{padding:18px}.links{gap:12px}.links a{font-size:.88rem}p{font-size:1rem}footer{font-size:.84rem}.geo text{font-size:17px}.stations{padding:12px}.stations a{padding:7px 9px}}
+.image span{position:absolute;bottom:12px;left:14px;padding:3px 9px;font-size:.8125rem;line-height:1.4;background:#102237b8;color:white;border-radius:6px;max-width:92%}
+.gallery .image span,.selected .image span{display:none}
+@media(max-width:390px){.logo{gap:6px;font-size:1.08rem}.logo img{width:32px}nav{gap:10px}.heading h2{font-size:1.2rem}.hero{height:137px}.storycopy h2{font-size:1.65rem}.pager button{width:32px}}
+.linksTop,.language{display:flex;align-items:center;gap:14px}
+.language{background:#f0f3f6;border:1px solid var(--line);gap:0;border-radius:10px;padding:3px}
+.language button{border:none;font-size:.875rem;border-radius:7px;background:none;color:#526578;height:34px;padding:0 10px;font-weight:600}
+.language button[aria-pressed=true]{background:var(--ink);color:#fff}
+@media(max-width:1000px){nav{gap:17px}.linksTop{gap:9px}}
+@media(min-width:771px) and (max-width:890px){.logo{font-size:1.16rem;gap:5px}.logo img{width:32px}nav{gap:12px;font-size:.92rem}.language button{padding:0 7px}}
+@media(max-width:560px){.top nav{gap:8px;font-size:.95rem}.language button{padding:0 11px}.linksTop{gap:9px}}
+@media(max-width:365px){.top nav{font-size:.86rem}.language button{padding:0 7px}.logo{font-size:1rem;gap:4px}.logo img{width:29px}}
+
+.p6,.p7,.p8,.p9{background-image:url(peaks.webp);background-size:203% auto}
+.p6{background-position:0.7% 1.2%}.p7{background-position:99.3% 1.2%}
+.p8{background-position:0.7% 98.8%}.p9{background-position:99.3% 98.8%}
+.p10,.p11,.p12,.p13,.p14,.p15{background-image:url(places.webp);background-size:203% auto}
+.p10{background-position:0.7% 7%}.p11{background-position:99.3% 7%}
+.p12{background-position:0.7% 50%}.p13{background-position:99.3% 50%}
+.p14{background-position:0.7% 93%}.p15{background-position:99.3% 93%}
+.geo a .num{font:700 16px -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;fill:white;stroke:none;text-anchor:middle;dominant-baseline:central}
+.geo a:focus circle{stroke:var(--red)}
+.geo .tip{fill:#c23f2c}
+.geo .route-label{font-size:16px}.geo .route-label[text-anchor=start]{text-anchor:start}
+.geo .origin{font-size:14px}
+.geo .route-name{font-size:16px}
+.stations a{white-space:nowrap}
+@media(max-width:990px){
+ .geo .route-label,.geo .water{display:none}
+ .geo a circle{r:20px}
+ .geo a .num{font-size:23px}
+ .geo .route-name,.geo .origin{font-size:21px}
+ .geo .track{stroke-width:3.5px}
+}
