@@ -1,32 +1,32 @@
 'use strict'
 let days=[
 ['Нарита → Киото','Первый вечер в Киото','Путешествие начнётся в Нарите. Из аэропорта — на поезде через Токио в Киото. На первый вечер в плане только короткая прогулка по старой столице.','Киото','Переезд',0,0],
-['Киото','Чай и искусство кюдо','Утром планируется встреча в Дайдзи-ин, дзадзэн и чай. После обеда — индивидуальный урок кюдо. Для этого дня выбран летний комплект с полосатой хакамой.','Храм Дайдзи-ин','Традиции',0,0],
+['Киото','Чай и искусство кюдо','Утром в планах дзадзэн и чай в Дайдзи-ин. Для портрета в храме я выбрал летнее кимоно и полосатую хакаму. После обеда меня ждёт индивидуальный урок кюдо.','Храм Дайдзи-ин','Традиции',0,0],
 ['Киото','Гион-мацури','Утро отведено праздничному шествию. Хочется разглядеть резьбу и тканые панно на огромных повозках. После полудня — свободное время в Киото.','Гион-мацури','Праздник',0,0],
 ['Киото','Киото в доспехах','В программе Kyoto Samurai Walk. Если останется время, прогулка продолжится в Фусими Инари, среди длинных рядов алых ворот тории.','Фусими Инари','Прогулка',0,0],
-['Киото → Кавагутико','Из бамбуковой рощи к Фудзи','С утра — Арасияма и съёмка в историческом саду и бамбуковой роще, если позволит погода. Затем дорога к озеру Кавагутико у подножия Фудзи.','Кавагутико','Фотосъёмка',1,1],
-['Фудзи','Тропа Ёсида','Первый горный этап. От пятой станции путь идёт по тропе Ёсида к высокогорному приюту. На Фудзи в плане две ночи.','Тропа Ёсида','Горы',1,1],
-['Фудзи','День вершины','Главная цель дня — подняться к кромке кратера Фудзи и вернуться в приют. Время выхода зависит от условий на горе.','Фудзи','Восхождение',1,1],
-['Фудзи → Кисо','Спуск в долину Кисо','После спуска с Фудзи дорога ведёт на запад, в Кисо-Фукусиму. Вечер в долине между горными хребтами перед выходом на Онтакэ.','Кисо-Фукусима','Переезд',8,2],
-['Онтакэ','Вулкан Онтакэ','В плане — Кэнгаминэ и горная съёмка. В отличие от открытых склонов Фудзи, здесь в центре внимания каменные гребни и кратерные озёра.','Онтакэ','Восхождение',2,2],
-['Кисо → Омати','К Северным Альпам','Из долины Кисо через Мацумото в Синано-Омати. Вечер оставлен для отдыха в онсэне перед пересечением Японских Альп.','Омати','Переезд',9,3],
-['Татэяма','Через Куробэ к Муродо','Альпийский маршрут начинается в Огидзаве. Дальше — плотина Куробэ, горный транспорт и высокое плато Муродо.','Муродо','Горы',3,3],
-['Татэяма → Тояма','К святилищу на Ояме','Планируется выход с плато Муродо на вершину Ояма в массиве Татэяма. После спуска маршрут продолжается в сторону Тоямы.','Ояма','Восхождение',3,3],
-['Айнокура → Огимати','Деревни под соломенными крышами','Днём — прогулка по Айнокуре среди домов гассё-дзукури с крутыми соломенными крышами. Вечером — переезд в Огимати, чтобы утром дойти до места съёмки пешком.','Айнокура','Архитектура',4,4],
-['Сиракава-го → Канадзава','Три дома в Огимати','Утренняя фотосессия в Огимати подтверждена. Начнём у трёх домов среди рисовых полей. Затем — портреты в тёмно-синем шёлковом кимоно в старинном доме и панорама деревни со смотровой площадки. После съёмки — в Канадзаву.','Сиракава-го','Фотосъёмка',4,4],
+['Киото → Кавагутико','Из бамбуковой рощи к Фудзи','Если позволит погода, утром будем снимать в старинном саду и бамбуковой роще Арасиямы. Потом вернусь за багажом в Киото. Дальше в планах поезд до Мисимы и автобус к озеру Кавагутико.','Кавагутико','Фотосъёмка',1,1],
+['Фудзи','Тропа Ёсида','От пятой станции поднимусь по тропе Ёсида к приюту на восьмой станции. Хочу провести на горе две ночи. Пока жду открытия бронирования.','Тропа Ёсида','Горы',1,1],
+['Фудзи','День вершины','Надеюсь встретить рассвет у кратера Фудзи. Если погода и состояние тропы позволят, пройду по краю кратера до Кэнгаминэ. Если в приюте получится остаться только на одну ночь, спущусь к озеру в тот же день.','Фудзи','Восхождение',1,1],
+['Фудзи → Кисо','Спуск в долину Кисо','После Фудзи путь лежит через Оцуки и Мацумото в Кисо-Фукусиму. В гостинице в долине подтвердили, что можно приехать и поздно вечером. Утром отсюда отправлюсь к Онтакэ.','Кисо-Фукусима','Переезд',8,2],
+['Онтакэ','Вулкан Онтакэ','От Кисо-Фукусимы до канатной дороги, затем пешком по каменным гребням Онтакэ. Цель — Кэнгаминэ. Маршрут будет зависеть от того, какие участки откроют летом. Горная съёмка пока предварительная.','Онтакэ','Восхождение',2,2],
+['Кисо → Омати','К Северным Альпам','Из долины Кисо через Мацумото — в Синано-Омати. Если останется время, по пути загляну в Нараи на старом тракте Накасэндо. Переночую у станции, откуда утром отправляется автобус в Огидзаву.','Омати','Переезд',9,3],
+['Татэяма','Через Куробэ к Муродо','Из Огидзавы Альпийский маршрут ведёт через плотину Куробэ к плато Муродо. Хочу остаться наверху, чтобы увидеть закат у озера Микуригаикэ и закончить день в горячем источнике.','Муродо','Горы',3,3],
+['Татэяма → Тояма','К святилищу на Ояме','С плато Муродо планирую подняться к святилищу на вершине Ояма. После спуска продолжу путь по Альпийскому маршруту до Тоямы. Утром отсюда поеду к деревням Гокаямы.','Ояма','Восхождение',3,3],
+['Айнокура → Огимати','Деревни под соломенными крышами','Днём прогуляюсь по Айнокуре среди домов гассё-дзукури с крутыми соломенными крышами. После обеда поеду в Огимати. До ужина хочу успеть в онсэн с видом на реку Сё, а вечером пройду к трём домам, где начнётся утренняя съёмка.','Айнокура','Архитектура',4,4],
+['Сиракава-го → Канадзава','Три дома в Огимати','Съёмка в Огимати подтверждена. Начнём у трёх домов среди рисовых полей. Затем в планах портреты в тёмно-синем кимоно внутри старинного дома и вид на деревню со смотровой площадки Сирояма. После обеда — автобус в Канадзаву.','Сиракава-го','Фотосъёмка',4,4],
 ['Эйхэйдзи','Тишина монастыря','Из Канадзавы — в храмовый комплекс Эйхэйдзи. В программе вечерняя практика дзадзэн и монастырская кухня сёдзин-рёри.','Эйхэйдзи','Традиции',11,6],
 ['Эйхэйдзи → Канадзава','Утренняя служба','День начинается со службы в храме. После завтрака — дорога обратно в Канадзаву и свободный вечер.','Канадзава','Традиции',10,5],
 ['Канадзава','День перед Хакусаном','День без дальних переездов. Можно пройтись по старым кварталам Канадзавы, сделать несколько портретов и подготовиться к Хакусану.','Канадзава','Прогулка',10,5],
-['Хакусан','Тропа от Бэттодэай','Из Канадзавы — к началу тропы в Бэттодэай. В планах подняться к Муродо на Хакусане и провести ночь в горах.','Хакусан','Горы',6,7],
+['Хакусан','Тропа от Бэттодэай','Из Канадзавы поеду к началу тропы в Бэттодэай. На подъём до Муродо на склоне Хакусана отвёл целый день. Здесь планирую переночевать, чтобы утром выйти к вершине. На случай перемены погоды за мной остаётся номер в Канадзаве.','Хакусан','Горы',6,7],
 ['Хакусан → Канадзава','На вершину Хакусана','Второй день на Хакусане отведён выходу на вершину. После спуска через Бэттодэай — возвращение в Канадзаву.','Хакусан','Восхождение',6,7],
 ['Канадзава','Пауза в маршруте','Запасной день после Хакусана. Если погода не изменит планы, можно провести его в городе перед длинной дорогой на север.','Канадзава','Отдых',10,5],
-['Канадзава → Цуруока','На север Хонсю','Переезд в Цуруоку. Впереди Дэва Сандзан — три священные горы Ямагаты, связанные паломническими тропами.','Цуруока','Переезд',12,8],
+['Канадзава → Цуруока','На север Хонсю','Из Канадзавы путь лежит на север Хонсю, в Цуруоку. Перед паломничеством по Дэва Сандзан хочу провести два вечера среди рисовых полей Сёнай.','Цуруока','Переезд',12,8],
 ['Цуруока','Накануне паломничества','Спокойный день в Цуруоке для подготовки к переходу через Хагуро, Гассан и Юдоно.','Цуруока','Отдых',12,8],
 ['Хагуро','Кедровая аллея Хагуро','Подъём по каменной лестнице среди старых кедров. На пути — деревянная пятиярусная пагода, а в конце дня запланирована ночь у храма.','Хагуро','Паломничество',5,9],
-['Гассан → Юдоно','Переход через Гассан','От восьмой станции намечено восхождение на Гассан, пятую вершину путешествия. Дальше тропа ведёт в сторону Юдоно.','Гассан','Восхождение',7,9],
+['Гассан → Юдоно','Переход через Гассан','От восьмой станции тропа поднимается на Гассан, пятую вершину путешествия. Затем предстоит спуск к Юдоно, где я планирую провести две ночи у святилища.','Гассан','Восхождение',7,9],
 ['Юдоно','День у святилища','После длинного горного перехода — день у святилища Юдоно и отдых перед выходом из гор.','Юдоно','Паломничество',13,9],
-['Юдоно → Цуруока','Из гор в город','Пеший участок до Тасоминка, затем возвращение в Цуруоку. Вечером — подготовка к дороге в столицу.','Цуруока','Переезд',12,8],
-['Цуруока → Токио','Последние портреты в кимоно','Поезд через Ниигату в Токио. Если хватит времени, в планах съёмка в зелени Камакуры. Альтернативный вариант — Асакуса.','Токио','Фотосъёмка',14,10],
+['Юдоно → Цуруока','Из гор в город','Пеший участок по старой дороге Рокудзюригоэ закончится в Тасоминке. Если успею до закрытия, заеду в храм Дайнитибо. Иначе поеду прямо в Цуруоку, к утреннему поезду на юг.','Цуруока','Переезд',12,8],
+['Цуруока → Токио','Последние портреты в кимоно','Поездом через Ниигату в Токио. Для последних портретов в кимоно я выбрал зелёные аллеи Камакуры. Если останется время, продолжу съёмку вечером в Асакусе. Договорённости с фотографами пока нет.','Токио','Фотосъёмка',14,10],
 ['Токио → Нарита','Возвращение домой','Последнее утро в Токио и переезд в Нариту. За четыре недели маршрут соединит Киото, пять гор, деревни Хонсю и храмы Дэва Сандзан.','Нарита','Переезд',15,11]
 ]
 let summits=[['Фудзи','富士山',6],['Онтакэ','御嶽山',8],['Татэяма','立山',11],['Хакусан','白山',18],['Гассан','月山',23]]
@@ -50,12 +50,18 @@ const photo=(n,day)=>'<div class="image p'+n+'" role="img" aria-label="'+(en?'Il
 const byDay=n=>'#day-'+(n+1)
 const linkToMap=n=>'#map-'+n
 let index=0
-const stays=[["отель в центре Киото", "hotel in central Kyoto"], ["отель в центре Киото", "hotel in central Kyoto"], ["отель в центре Киото", "hotel in central Kyoto"], ["отель в центре Киото", "hotel in central Kyoto"], ["гостиница у подножия Фудзи", "hotel at the foot of Mount Fuji"], ["горный приют на тропе Ёсида", "mountain hut on the Yoshida Trail"], ["горный приют на тропе Ёсида", "mountain hut on the Yoshida Trail"], ["гостиница в Кисо-Фукусиме", "inn in Kiso-Fukushima"], ["гостиница в Кисо-Фукусиме", "inn in Kiso-Fukushima"], ["рёкан с онсэном в Омати", "onsen ryokan in Omachi"], ["горный приют на плато Муродо", "mountain lodge on the Murodo Plateau"], ["отель в Тояме", "hotel in Toyama"], ["дом гассё-дзукури в Огимати", "gassho-zukuri house in Ogimachi"], ["отель в Канадзаве", "hotel in Kanazawa"], ["монастырь Эйхэйдзи", "Eiheiji monastery"], ["отель в Канадзаве", "hotel in Kanazawa"], ["отель в Канадзаве", "hotel in Kanazawa"], ["горный приют на Хакусане", "mountain lodge on Hakusan"], ["отель в Канадзаве", "hotel in Kanazawa"], ["отель в Канадзаве", "hotel in Kanazawa"], ["отель в Цуруоке", "hotel in Tsuruoka"], ["отель в Цуруоке", "hotel in Tsuruoka"], ["паломнический дом при храме на Хагуро", "pilgrim lodging at the shrine on Mount Haguro"], ["паломнический приют у святилища Юдоно", "pilgrim lodge near Yudono shrine"], ["паломнический приют у святилища Юдоно", "pilgrim lodge near Yudono shrine"], ["отель в Цуруоке", "hotel in Tsuruoka"], ["отель в Токио", "hotel in Tokyo"], ["", ""]]
+const stays=[["отель в центре Киото","hotel in central Kyoto"],["отель в центре Киото","hotel in central Kyoto"],["отель в центре Киото","hotel in central Kyoto"],["отель в центре Киото","hotel in central Kyoto"],["гостиница у станции Кавагутико","hotel near Kawaguchiko Station"],["горный приют на тропе Ёсида","mountain hut on the Yoshida Trail"],["приют на Фудзи или гостиница у озера","hut on Mount Fuji or a hotel by the lake"],["гостиница в Кисо-Фукусиме","inn in Kiso-Fukushima"],["гостиница в Кисо-Фукусиме","inn in Kiso-Fukushima"],["отель у станции Синано-Омати","hotel by Shinano-Omachi Station"],["горный приют с онсэном на плато Муродо","mountain lodge with a hot spring on the Murodo Plateau"],["отель у вокзала Тоямы","hotel by Toyama Station"],["дом гассё-дзукури у ручья в Огимати","traditional thatched house by a stream in Ogimachi"],["отель в Канадзаве","hotel in Kanazawa"],["гостевой дом при храме Эйхэйдзи","temple lodging at Eiheiji"],["отель в Канадзаве","hotel in Kanazawa"],["отель в Канадзаве","hotel in Kanazawa"],["горный приют на Хакусане","mountain lodge on Hakusan"],["отель в Канадзаве","hotel in Kanazawa"],["отель в Канадзаве","hotel in Kanazawa"],["отель среди рисовых полей Сёнай","hotel among the rice fields of Shonai"],["отель среди рисовых полей Сёнай","hotel among the rice fields of Shonai"],["паломнический дом при храме на Хагуро","pilgrim lodging at the shrine on Mount Haguro"],["паломнический приют у святилища Юдоно","pilgrim lodge near Yudono shrine"],["паломнический приют у святилища Юдоно","pilgrim lodge near Yudono shrine"],["отель у станции Цуруока","hotel near Tsuruoka Station"],["отель в Асакусе","hotel in Asakusa"],["",""]]
+// Day numbers follow the public itinerary, counting the arrival day as day one.
+const confirmedNights=new Set([1,2,3,4,8,9,10,12,14,15,16,17,19,20,27])
+function overnightLabel(n){
+ if(confirmedNights.has(n+1)) return en?'Overnight stay confirmed':'Ночлег подтверждён'
+ if(n===12) return en?'Awaiting confirmation':'Жду подтверждения ночлега'
+ return en?'Planned overnight stay':'Ночлег в планах'
+}
 function villageNotes(n){
  if(n===12) return {
-  note:en?'I’ve requested a room in Ogimachi for the night of 27 July and am waiting for confirmation.':'Отправил запрос на ночлег в Огимати с 27 на 28 июля. Жду подтверждения.',
   url:'https://www.goyomon.burari.biz/sub01.html',
-  label:en?'What such a house looks like inside':'Как выглядит такой дом внутри'
+  label:en?'Inside a house in Ainokura':'Дом в Айнокуре изнутри'
  }
  if(n===13) return {
   url:'https://shirakawa-go.gr.jp/',
@@ -64,7 +70,7 @@ function villageNotes(n){
  return {}
 }
 function showDay(n){
- const {note,url,label}=villageNotes(n)
+ const {url,label}=villageNotes(n)
  const visit=url?`<a target="_blank" rel="noopener noreferrer" href="${url}">${label}</a>`:''
  index=n
  const [title,name,body,where,type,p,m]=days[n]
@@ -72,7 +78,7 @@ function showDay(n){
  const chips=days.map((d,i)=>`<a href="${byDay(i)}" aria-label="${fmt(i)} · ${d[0]}" ${n===i?'aria-current="date"':''}><span>${fmt(i,{weekday:'short'})}</span><strong>${short(i)}</strong></a>`).join('')
  content.innerHTML=`<div class="heading"><h2>${en?'Daily itinerary':'Маршрут по дням'}</h2><div class="pager"><span>${en?'Day':'День'} ${n+1} ${en?'of':'из'} 28</span><button aria-label="${en?'Previous day':'Предыдущий день'}" ${!n?'disabled':''} id="prev">${prev}</button><button aria-label="${en?'Next day':'Следующий день'}" ${n===27?'disabled':''} id="next">${next}</button></div></div>
  <div class="rail">${chips}</div>
- <article class="story">${photo(p,n)}<div class="storycopy"><div class="meta">${fmt(n)} · ${type}</div><h2>${name}</h2><div class="city">${pin}${title}${peak<0?'':' · '+elevation(peak)}</div><p>${body}</p>${stays[n][0]?`<p><strong>${en?'Overnight':'Ночлег'}:</strong> ${stays[n][en?1:0]}</p>`:''}${note?`<p><strong>${note}</strong></p>`:''}<div class="links"><a href="${linkToMap(m)}">${en?'View on route map':'На схеме маршрута'}</a><a target="_blank" rel="noreferrer" href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(where+(en?', Japan':', Япония'))}">${en?'Google Maps':'Google Карты'}</a>${visit}</div></div></article>`
+ <article class="story">${photo(p,n)}<div class="storycopy"><div class="meta">${fmt(n)} · ${type}</div><h2>${name}</h2><div class="city">${pin}${title}${peak<0?'':' · '+elevation(peak)}</div><p>${body}</p>${stays[n][0]?`<p><strong>${overnightLabel(n)} ·</strong> ${stays[n][en?1:0]}</p>`:''}<div class="links"><a href="${linkToMap(m)}">${en?'View on route map':'На схеме маршрута'}</a><a target="_blank" rel="noreferrer" href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(where+(en?', Japan':', Япония'))}">${en?'Google Maps':'Google Карты'}</a>${visit}</div></div></article>`
  const rail=content.querySelector('.rail'),selected=rail.querySelector('[aria-current]')
  rail.scrollLeft=selected.offsetLeft-rail.clientWidth/2+selected.offsetWidth/2
  document.getElementById('prev').onclick=()=>location.hash=byDay(n-1)
@@ -128,32 +134,32 @@ function render(){
 window.addEventListener('hashchange',render)
 const enDays=[
 ["Narita → Kyoto","First evening in Kyoto","The journey begins at Narita Airport. After a train ride through Tokyo to Kyoto, there’s time for a short evening walk in the old capital.","Kyoto","Travel"],
-["Kyoto","Tea and the art of kyudo","The morning plan is to visit Daiji-in for seated meditation and tea. In the afternoon, a private kyudo lesson awaits. The outfit for the day is a lightweight summer ensemble with striped hakama.","Daiji-in Temple","Traditions"],
+["Kyoto","Tea and the art of kyudo","I’m hoping to start the day with seated meditation and tea at Daiji-in. I’ve chosen a summer kimono and striped hakama for a portrait at the temple. In the afternoon I have a private kyudo lesson.","Daiji-in Temple","Traditions"],
 ["Kyoto","Gion Matsuri","The morning is set aside for the festival procession and a close look at the carvings and woven panels on the great floats. The afternoon is free to explore Kyoto.","Gion Matsuri","Festival"],
 ["Kyoto","A walk through Kyoto in armour","The day starts with the Kyoto Samurai Walk. If time permits, the walk continues through the long rows of vermilion torii gates at Fushimi Inari.","Fushimi Inari","Walking"],
-["Kyoto → Kawaguchiko","From bamboo groves to Mount Fuji","Weather permitting, the morning starts with a photo session in a historic garden and bamboo grove in Arashiyama. Then it’s on to Lake Kawaguchi at the foot of Mount Fuji.","Kawaguchiko","Photography"],
-["Mount Fuji","The Yoshida Trail","The first mountain stage follows the Yoshida Trail from the fifth station to a mountain hut. The plan is to spend two nights on Fuji.","Yoshida Trail","Mountains"],
-["Mount Fuji","Summit day","The goal is to reach the rim of Fuji’s crater and return to the hut. The start time depends on conditions on the mountain.","Mount Fuji","Ascent"],
-["Mount Fuji → Kiso","Down to the Kiso Valley","After the descent, the route heads west to Kiso-Fukushima. An evening in the valley between mountain ranges offers a pause before Mount Ontake.","Kiso-Fukushima","Travel"],
-["Mount Ontake","The volcanic ridges of Ontake","The aim is to reach Kengamine and photograph the mountain. After Fuji’s open slopes, the focus turns to rocky ridges and crater lakes.","Mount Ontake","Ascent"],
-["Kiso → Omachi","Towards the Northern Alps","From the Kiso Valley, the route runs through Matsumoto to Shinano-Omachi. The evening is set aside for a soak in an onsen before crossing the Japanese Alps.","Omachi","Travel"],
-["Tateyama","Through Kurobe to Murodo","The Alpine Route starts at Ogizawa and passes Kurobe Dam. A succession of mountain lifts and buses leads up to the Murodo Plateau.","Murodo","Mountains"],
-["Tateyama → Toyama","The shrine on Mount Oyama","The plan is to climb from the Murodo Plateau to the summit of Oyama in the Tateyama range, then descend towards Toyama.","Mount Oyama Tateyama","Ascent"],
-["Ainokura → Ogimachi","Villages under thatched roofs","A walk among the steep thatched roofs of Ainokura’s traditional gassho-zukuri houses. In the evening, I’ll head to Ogimachi so I can walk to the photo session the next morning.","Ainokura","Architecture"],
-["Shirakawa-go → Kanazawa","Three houses in Ogimachi","The morning photo session in Ogimachi is confirmed. We’ll start by the three houses among the rice paddies, then take portraits in a deep navy silk kimono inside a traditional house. After a panoramic view from the village lookout, I’ll head to Kanazawa.","Shirakawa-go","Photography"],
+["Kyoto → Kawaguchiko","From bamboo groves to Mount Fuji","Weather permitting, the morning is reserved for portraits in a historic garden and a bamboo grove in Arashiyama. I’ll return to central Kyoto for my bags, then take the train to Mishima and a bus to Lake Kawaguchiko.","Kawaguchiko","Photography"],
+["Mount Fuji","The Yoshida Trail","From the fifth station I’ll follow the Yoshida Trail to a hut at the eighth station. I’m hoping to spend two nights on the mountain once reservations open.","Yoshida Trail","Mountains"],
+["Mount Fuji","Summit day","I hope to see the sun rise over Fuji’s crater. If the weather and trail conditions allow, I’ll follow the rim to Kengamine. If a second night in the hut isn’t possible, I’ll descend to the lake the same day.","Mount Fuji","Ascent"],
+["Mount Fuji → Kiso","Down to the Kiso Valley","From Fuji I’ll travel via Otsuki and Matsumoto to Kiso-Fukushima. The inn in the valley has confirmed that a late arrival is possible. The next morning I’ll head for Mount Ontake.","Kiso-Fukushima","Travel"],
+["Mount Ontake","The volcanic ridges of Ontake","From Kiso-Fukushima I’ll head for the ropeway, then follow the rocky ridges of Ontake towards Kengamine. The route depends on which sections open for summer. A mountain photo session is tentatively planned.","Mount Ontake","Ascent"],
+["Kiso → Omachi","Towards the Northern Alps","From the Kiso Valley I’ll travel via Matsumoto to Shinano-Omachi. If there’s time, I’ll stop at Narai on the old Nakasendo road. I’ll stay near the station for the morning bus to Ogizawa.","Omachi","Travel"],
+["Tateyama","Through Kurobe to Murodo","The Alpine Route leads from Ogizawa across Kurobe Dam to the Murodo Plateau. I’d like to stay high in the mountains, watch the sunset by Lake Mikurigaike and end the day in the hot spring.","Murodo","Mountains"],
+["Tateyama → Toyama","The shrine on Mount Oyama","From the Murodo Plateau I plan to climb to the shrine on the summit of Oyama. Then I’ll follow the Alpine Route down to Toyama, ready to travel to the villages of Gokayama the next morning.","Mount Oyama Tateyama","Ascent"],
+["Ainokura → Ogimachi","Villages under thatched roofs","I’ll spend the day among Ainokura’s steep thatched roofs, then take an afternoon bus to Ogimachi. I hope to visit the hot spring overlooking the Sho River before dinner. In the evening I’ll walk to the three houses where the next morning’s photo session begins.","Ainokura","Architecture"],
+["Shirakawa-go → Kanazawa","Three houses in Ogimachi","The morning photo session in Ogimachi is confirmed. We’ll start by the three houses in the rice fields, then take portraits in a dark blue kimono inside a traditional home. After a view of the village from Shiroyama, I’ll catch the afternoon bus to Kanazawa.","Shirakawa-go","Photography"],
 ["Eiheiji","The quiet of the monastery","From Kanazawa, the journey continues to the temple complex at Eiheiji for evening zazen meditation and shojin ryori, traditional Buddhist cuisine.","Eiheiji","Traditions"],
 ["Eiheiji → Kanazawa","Morning service","The day starts with a temple service. After breakfast, it’s back to Kanazawa for a free evening.","Kanazawa","Traditions"],
 ["Kanazawa","A day before Hakusan","A day without long journeys. There’s time to walk through Kanazawa’s historic neighbourhoods, take some portraits and prepare for the climb up Hakusan.","Kanazawa","Walking"],
-["Hakusan","The trail from Bettodeai","From Kanazawa to the trailhead at Bettodeai. The plan is to climb to Murodo on Hakusan and spend the night in the mountains.","Mount Hakusan","Mountains"],
+["Hakusan","The trail from Bettodeai","From Kanazawa I’ll head to the Bettodeai trailhead. I’ve set aside the day to climb to Murodo on Mount Hakusan, where I hope to spend the night before the summit walk. I’ve kept my room in Kanazawa in case the weather turns.","Mount Hakusan","Mountains"],
 ["Hakusan → Kanazawa","The summit of Hakusan","The second day on Hakusan is for the summit attempt, followed by the descent via Bettodeai and the journey back to Kanazawa.","Mount Hakusan","Ascent"],
 ["Kanazawa","A pause in Kanazawa","A spare day after Hakusan. If the weather holds, there’s time to explore the city before the long journey north.","Kanazawa","Rest"],
-["Kanazawa → Tsuruoka","North across Honshu","The route continues to Tsuruoka, the gateway to Dewa Sanzan. Pilgrimage trails link the three sacred mountains of Yamagata.","Tsuruoka","Travel"],
+["Kanazawa → Tsuruoka","North across Honshu","From Kanazawa I’ll travel north to Tsuruoka. Before the pilgrimage through the three mountains of Dewa Sanzan, I hope to spend two evenings among the rice fields of the Shonai Plain.","Tsuruoka","Travel"],
 ["Tsuruoka","Before the pilgrimage","A quiet day in Tsuruoka to prepare for the journey across Haguro, Gassan and Yudono.","Tsuruoka","Rest"],
 ["Haguro","The cedar avenue of Haguro","Stone steps climb through ancient cedars past a wooden five-storey pagoda. The plan is to spend the night near the temple.","Mount Haguro","Pilgrimage"],
-["Gassan → Yudono","Crossing Mount Gassan","The climb starts from the eighth station on Mount Gassan, the fifth summit of the trip. The trail then continues towards Yudono.","Mount Gassan","Ascent"],
+["Gassan → Yudono","Crossing Mount Gassan","From the eighth station the trail climbs to Mount Gassan, the fifth summit of the journey. From there I’ll descend towards Yudono, where I hope to spend two nights near the shrine.","Mount Gassan","Ascent"],
 ["Yudono","A day at the shrine","After the long mountain crossing, a day at Yudono Shrine leaves time to rest before the walk out of the mountains.","Mount Yudono","Pilgrimage"],
-["Yudono → Tsuruoka","Back to the city","The walking stage ends at Tasominka, followed by the journey to Tsuruoka. The evening is set aside for the trip to the capital the next morning.","Tsuruoka","Travel"],
-["Tsuruoka → Tokyo","Final portraits in kimono","The train runs via Niigata to Tokyo. If time permits, the plan is a photo session among the greenery of Kamakura. Asakusa is the alternative.","Tokyo","Photography"],
+["Yudono → Tsuruoka","Back to the city","My walk along the old Rokujurigoe road ends at Tasominka. If I arrive in time I’ll stop at Dainichibo Temple. Otherwise I’ll go straight to Tsuruoka for the morning train south.","Tsuruoka","Travel"],
+["Tsuruoka → Tokyo","Final portraits in kimono","I’ll take the train via Niigata to Tokyo. My first choice for the final kimono portraits is the greenery of Kamakura. If time allows, I’ll continue in Asakusa in the evening. The photographers are still to be confirmed.","Tokyo","Photography"],
 ["Tokyo → Narita","The journey home","One last morning in Tokyo before heading to Narita. Four weeks on the road will have brought together Kyoto, five mountains, the villages of Honshu and the temples of Dewa Sanzan.","Narita","Travel"]
 ]
 const names=['Kyoto','Mount Fuji','Kiso & Ontake','Tateyama','Shirakawa-go','Kanazawa','Eiheiji','Hakusan','Tsuruoka','Dewa Sanzan','Tokyo','Narita']
