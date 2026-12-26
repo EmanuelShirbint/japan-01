@@ -12,8 +12,8 @@ let days=[
 ['Кисо → Омати','К Северным Альпам','Из долины Кисо через Мацумото в Синано-Омати. Вечер оставлен для отдыха в онсэне перед пересечением Японских Альп.','Омати','Переезд',9,3],
 ['Татэяма','Через Куробэ к Муродо','Альпийский маршрут начинается в Огидзаве. Дальше — плотина Куробэ, горный транспорт и высокое плато Муродо.','Муродо','Горы',3,3],
 ['Татэяма → Тояма','К святилищу на Ояме','Планируется выход с плато Муродо на вершину Ояма в массиве Татэяма. После спуска маршрут продолжается в сторону Тоямы.','Ояма','Восхождение',3,3],
-['Аинокура → Огимати','Деревни под соломенными крышами','День в Аинокуре среди традиционных домов гассё-дзукури. Вечером — переезд в Огимати, поближе к месту утренней съёмки.','Аинокура','Архитектура',4,4],
-['Сиракава-го → Канадзава','Три дома в Огимати','Портреты в тёмно-синем шёлковом кимоно на фоне рисовых полей. В плане также интерьер старого дома и панорама деревни со смотровой площадки. Затем — Канадзава.','Сиракава-го','Фотосъёмка',4,4],
+['Айнокура → Огимати','Деревни под соломенными крышами','Днём — прогулка по Айнокуре среди домов гассё-дзукури с крутыми соломенными крышами. Вечером — переезд в Огимати, чтобы утром дойти до места съёмки пешком.','Айнокура','Архитектура',4,4],
+['Сиракава-го → Канадзава','Три дома в Огимати','Утренняя фотосессия в Огимати подтверждена. Начнём у трёх домов среди рисовых полей. Затем — портреты в тёмно-синем шёлковом кимоно в старинном доме и панорама деревни со смотровой площадки. После съёмки — в Канадзаву.','Сиракава-го','Фотосъёмка',4,4],
 ['Эйхэйдзи','Тишина монастыря','Из Канадзавы — в храмовый комплекс Эйхэйдзи. В программе вечерняя практика дзадзэн и монастырская кухня сёдзин-рёри.','Эйхэйдзи','Традиции',11,6],
 ['Эйхэйдзи → Канадзава','Утренняя служба','День начинается со службы в храме. После завтрака — дорога обратно в Канадзаву и свободный вечер.','Канадзава','Традиции',10,5],
 ['Канадзава','День перед Хакусаном','День без дальних переездов. Можно пройтись по старым кварталам Канадзавы, сделать несколько портретов и подготовиться к Хакусану.','Канадзава','Прогулка',10,5],
@@ -50,14 +50,28 @@ const photo=(n,day)=>'<div class="image p'+n+'" role="img" aria-label="'+(en?'Il
 const byDay=n=>'#day-'+(n+1)
 const linkToMap=n=>'#map-'+n
 let index=0
+function villageNotes(n){
+ if(n===12) return {
+  note:en?'I’ve requested a room in Ogimachi for the night of 27 July and am waiting for confirmation.':'Отправил запрос на ночлег в Огимати с 27 на 28 июля. Жду подтверждения.',
+  url:'https://www.goyomon.burari.biz/sub01.html',
+  label:en?'Inside a house in Ainokura · Goyomon':'Дом в Айнокуре · Goyomon'
+ }
+ if(n===13) return {
+  url:'https://shirakawa-go.gr.jp/',
+  label:en?'Shirakawa-go tourism':'Сайт Сиракава-го'
+ }
+ return {}
+}
 function showDay(n){
+ const {note,url,label}=villageNotes(n)
+ const visit=url?`<a target="_blank" rel="noopener noreferrer" href="${url}">${label}</a>`:''
  index=n
  const [title,name,body,where,type,p,m]=days[n]
  const peak=summits.findIndex(row=>row[2]===n)
  const chips=days.map((d,i)=>`<a href="${byDay(i)}" aria-label="${fmt(i)} · ${d[0]}" ${n===i?'aria-current="date"':''}><span>${fmt(i,{weekday:'short'})}</span><strong>${short(i)}</strong></a>`).join('')
  content.innerHTML=`<div class="heading"><h2>${en?'Daily itinerary':'Маршрут по дням'}</h2><div class="pager"><span>${en?'Day':'День'} ${n+1} ${en?'of':'из'} 28</span><button aria-label="${en?'Previous day':'Предыдущий день'}" ${!n?'disabled':''} id="prev">${prev}</button><button aria-label="${en?'Next day':'Следующий день'}" ${n===27?'disabled':''} id="next">${next}</button></div></div>
  <div class="rail">${chips}</div>
- <article class="story">${photo(p,n)}<div class="storycopy"><div class="meta">${fmt(n)} · ${type}</div><h2>${name}</h2><div class="city">${pin}${title}${peak<0?'':' · '+elevation(peak)}</div><p>${body}</p><div class="links"><a href="${linkToMap(m)}">${en?'View on route map':'На схеме маршрута'}</a><a target="_blank" rel="noreferrer" href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(where+(en?', Japan':', Япония'))}">${en?'Google Maps':'Google Карты'}</a></div></div></article>`
+ <article class="story">${photo(p,n)}<div class="storycopy"><div class="meta">${fmt(n)} · ${type}</div><h2>${name}</h2><div class="city">${pin}${title}${peak<0?'':' · '+elevation(peak)}</div><p>${body}</p>${note?`<p><strong>${note}</strong></p>`:''}<div class="links"><a href="${linkToMap(m)}">${en?'View on route map':'На схеме маршрута'}</a><a target="_blank" rel="noreferrer" href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(where+(en?', Japan':', Япония'))}">${en?'Google Maps':'Google Карты'}</a>${visit}</div></div></article>`
  const rail=content.querySelector('.rail'),selected=rail.querySelector('[aria-current]')
  rail.scrollLeft=selected.offsetLeft-rail.clientWidth/2+selected.offsetWidth/2
  document.getElementById('prev').onclick=()=>location.hash=byDay(n-1)
@@ -124,8 +138,8 @@ const enDays=[
 ["Kiso → Omachi","Towards the Northern Alps","From the Kiso Valley, the route runs through Matsumoto to Shinano-Omachi. The evening is set aside for a soak in an onsen before crossing the Japanese Alps.","Omachi","Travel"],
 ["Tateyama","Through Kurobe to Murodo","The Alpine Route starts at Ogizawa and passes Kurobe Dam. A succession of mountain lifts and buses leads up to the Murodo Plateau.","Murodo","Mountains"],
 ["Tateyama → Toyama","The shrine on Mount Oyama","The plan is to climb from the Murodo Plateau to the summit of Oyama in the Tateyama range, then descend towards Toyama.","Mount Oyama Tateyama","Ascent"],
-["Ainokura → Ogimachi","Villages under thatched roofs","A day among the steep roofs of Ainokura’s traditional gassho-zukuri houses. In the evening, the route continues to Ogimachi for the next morning’s photo session.","Ainokura","Architecture"],
-["Shirakawa-go → Kanazawa","Three houses in Ogimachi","Portraits in a deep navy silk kimono against a backdrop of rice paddies. The plan also includes the interior of a traditional house and a panorama from the village lookout, followed by the journey to Kanazawa.","Shirakawa-go","Photography"],
+["Ainokura → Ogimachi","Villages under thatched roofs","A walk among the steep thatched roofs of Ainokura’s traditional gassho-zukuri houses. In the evening, I’ll head to Ogimachi so I can walk to the photo session the next morning.","Ainokura","Architecture"],
+["Shirakawa-go → Kanazawa","Three houses in Ogimachi","The morning photo session in Ogimachi is confirmed. We’ll start by the three houses among the rice paddies, then take portraits in a deep navy silk kimono inside a traditional house. After a panoramic view from the village lookout, I’ll head to Kanazawa.","Shirakawa-go","Photography"],
 ["Eiheiji","The quiet of the monastery","From Kanazawa, the journey continues to the temple complex at Eiheiji for evening zazen meditation and shojin ryori, traditional Buddhist cuisine.","Eiheiji","Traditions"],
 ["Eiheiji → Kanazawa","Morning service","The day starts with a temple service. After breakfast, it’s back to Kanazawa for a free evening.","Kanazawa","Traditions"],
 ["Kanazawa","A day before Hakusan","A day without long journeys. There’s time to walk through Kanazawa’s historic neighbourhoods, take some portraits and prepare for the climb up Hakusan.","Kanazawa","Walking"],
