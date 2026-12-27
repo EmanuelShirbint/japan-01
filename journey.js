@@ -72,86 +72,86 @@ function villageNotes(n){
 // Planned walking stages only; transport elevation changes are excluded.
 const walkingStages={
  "3": [
-  "Фусими Инари — прогулка по храмовым тропам по возможности; набор, спуск и дистанция зависят от выбранного участка.",
-  "Fushimi Inari — optional shrine-trail walk; ascent, descent and distance depend on the section chosen."
+  "Если останется время, пройдусь по храмовым тропам Фусими Инари. Набор и спуск высоты, а также протяжённость прогулки будут зависеть от выбранного маршрута.",
+  "If time permits, I’ll walk along the shrine trails at Fushimi Inari. Elevation gain, descent and walking distance will depend on the route I choose."
  ],
  "5": [
-  "Фудзи: 5-я станция (2 305 м) → приют (около 3 100 м, если подтвердится). Набор не менее ≈800 м; суммарный спуск и километраж участка уточняются.",
-  "Fuji: 5th station (2,305 m) → hut (approx. 3,100 m, if confirmed). Ascent at least approx. 800 m; cumulative descent and section distance to be confirmed.",
+  "Начну подъём на Фудзи с пятой станции на высоте 2 305 м и поднимусь до приюта на высоте около 3 100 м, если удастся подтвердить ночлег. Минимальный набор высоты составит около 795 м. Суммарный набор, спуск и длину пешего участка ещё предстоит уточнить.",
+  "I’ll begin climbing Fuji from the fifth station at 2,305 m and hike up to the hut at about 3,100 m, if the overnight stay is confirmed. The minimum elevation gain will be about 795 m. Cumulative ascent, descent and walking distance are still to be confirmed.",
   [
    "https://www.fujisan-climb.jp/en/comparison-of-routes/",
    "https://en.fujiyoshida.net/spot/index.php?p=276"
   ]
  ],
  "6": [
-  "Фудзи: приют (≈3 100 м) → Кэнгаминэ (3 776 м) → приют: набор и спуск не менее ≈680 м каждый. При спуске до 5-й станции в этот же день — спуск не менее ≈1 470 м. Точный километраж и суммарные перепады зависят от ночлега и обхода кратера.",
-  "Fuji: hut (approx. 3,100 m) → Kengamine (3,776 m) → hut: at least approx. 680 m of ascent and descent each. If descending to the 5th station the same day, descent is at least approx. 1,470 m. Exact distance and cumulative elevation change depend on lodging and the crater circuit.",
+  "Из приюта на высоте около 3 100 м поднимусь на вершину Фудзи, Кэнгаминэ, на высоте 3 776 м. Если вернусь в приют, минимальный набор и спуск составят по 676 м. Если спущусь сразу до пятой станции на высоте 2 305 м, минимальный спуск составит 1 471 м. Суммарный набор, спуск и километраж зависят от ночлега и обхода кратера.",
+  "I’ll climb from the hut at about 3,100 m to Kengamine, the summit of Fuji, at 3,776 m. If I return to the hut, the minimum ascent and descent will each be about 676 m. If I descend directly to the fifth station at 2,305 m, the minimum descent will be 1,471 m. Cumulative ascent, descent and distance depend on lodging and whether I walk around the crater.",
   [
    "https://www.fujisan-climb.jp/en/comparison-of-routes/",
    "https://en.fujiyoshida.net/spot/index.php?p=276"
   ]
  ],
  "7": [
-  "Фудзи: при второй ночи в приюте — спуск с ≈3 100 м до 2 305 м, перепад ≈795 м; суммарный набор, спуск и дистанция уточняются. Если спуск состоялся накануне, горного перехода нет.",
-  "Fuji: if staying a second night in the hut, descend from approx. 3,100 m to 2,305 m (approx. 795 m net loss); cumulative ascent, descent and distance to be confirmed. If the descent was the previous day, no mountain hike.",
+  "Если проведу вторую ночь на Фудзи, утром спущусь из приюта на высоте около 3 100 м до пятой станции на высоте 2 305 м. Перепад высот при спуске составит около 795 м; суммарный набор, спуск и дистанцию уточню после выбора маршрута. Если спущусь накануне, горного перехода в этот день не будет.",
+  "If I spend a second night on Fuji, I’ll descend in the morning from the hut at about 3,100 m to the fifth station at 2,305 m. The net elevation loss will be about 795 m; cumulative ascent, descent and distance will be confirmed once the route is chosen. If I descend the previous day, there will be no mountain hike today.",
   [
    "https://www.fujisan-climb.jp/en/comparison-of-routes/",
    "https://en.fujiyoshida.net/spot/index.php?p=276"
   ]
  ],
  "8": [
-  "Онтакэ: станция Иимори (2 150 м) → Кэнгаминэ (3 067 м) → Иимори. Набор ≈1 030 м, спуск ≈1 030 м, дистанция 7,8 км (при открытом маршруте).",
-  "Ontake: Iimori station (2,150 m) → Kengamine (3,067 m) → Iimori. Ascent approx. 1,030 m, descent approx. 1,030 m, distance 7.8 km (subject to trail access).",
+  "От верхней станции канатной дороги Иимори на высоте 2 150 м поднимусь на вершину Онтакэ, Кэнгаминэ, на высоте 3 067 м, а затем спущусь обратно к станции. Суммарный набор и спуск высоты составят примерно по 1 030 м. Общая протяжённость пешего маршрута — 7,8 км, если тропа будет открыта.",
+  "I’ll start at the upper Iimori ropeway station at 2,150 m, climb to Kengamine, the summit of Ontake at 3,067 m, and descend back to the station. Cumulative ascent and descent will each be about 1,030 m. The total walking distance will be 7.8 km, subject to trail access.",
   [
    "https://thejapanalps.com/route/mt-ontake/route-01/"
   ]
  ],
  "10": [
-  "Муродо (2 450 м): подъём транспортом, не пешком. Дистанция, набор и спуск прогулки вокруг озера пока не рассчитаны.",
-  "Murodo (2,450 m): ascent by transport, not on foot. Distance, ascent and descent for the lake walk are not yet calculated."
+  "Поднимусь на плато Муродо на высоту 2 450 м на транспорте. Пешком планирую прогуляться у озера; набор, спуск и протяжённость этой прогулки пока не рассчитаны.",
+  "I’ll travel up to the Murodo Plateau at 2,450 m by transport. I plan to walk by the lake; elevation gain, descent and distance for that walk have not yet been calculated."
  ],
  "11": [
-  "Татэяма: терминал Муродо (2 450 м) → Ояма (3 003 м) → терминал Муродо. Набор 590 м, спуск 590 м, дистанция 5,8 км (без подхода от приюта).",
-  "Tateyama: Murodo Terminal (2,450 m) → Oyama (3,003 m) → Murodo Terminal. Ascent 590 m, descent 590 m, distance 5.8 km (excluding the approach from the lodge).",
+  "Начну пеший подъём от терминала Муродо на высоте 2 450 м, поднимусь к святилищу на вершине Ояма на высоте 3 003 м и спущусь обратно к терминалу. Суммарный набор высоты составит 590 м, спуск — 590 м, а общая протяжённость пешего маршрута — 5,8 км, без учёта подхода от приюта.",
+  "I’ll start walking from Murodo Terminal at 2,450 m, climb to the shrine on the summit of Oyama at 3,003 m and descend back to the terminal. Cumulative ascent will be 590 m, descent 590 m, and total walking distance 5.8 km, excluding the approach from the lodge.",
   [
    "https://www.pref.toyama.jp/documents/8174/01399294r08.pdf"
   ]
  ],
  "17": [
-  "Хакусан, тропа Сабо Синдо: Бэттодэай (1 260 м) → Муродо (2 445 м). Набор 1 223 м, спуск 38 м, дистанция 5,4 км.",
-  "Hakusan, Sabo Shindo Trail: Bettodeai (1,260 m) → Murodo (2,445 m). Ascent 1,223 m, descent 38 m, distance 5.4 km.",
+  "Начну подъём на Хакусан от Бэттодэай на высоте 1 260 м и по тропе Сабо Синдо поднимусь до горного приюта Муродо на высоте 2 445 м. Суммарный набор высоты составит 1 223 м, спуск по пути — 38 м. За день пройду 5,4 км.",
+  "I’ll begin climbing Hakusan at Bettodeai at 1,260 m and follow the Sabo Shindo Trail to the Murodo mountain lodge at 2,445 m. Cumulative ascent will be 1,223 m and descent along the way 38 m. I’ll walk 5.4 km that day.",
   [
    "https://www.pref.ishikawa.lg.jp/hakusan/tozaninf/documents/5detailedsectionlist.pdf"
   ]
  ],
  "18": [
-  "Хакусан: Муродо (2 445 м) → Годзэнгаминэ (2 702 м) → Бэттодэай (1 260 м), спуск по Сабо Синдо. Набор 295 м, спуск 1 480 м, дистанция 7,7 км.",
-  "Hakusan: Murodo (2,445 m) → Gozengamine (2,702 m) → Bettodeai (1,260 m), via Sabo Shindo descent trail. Ascent 295 m, descent 1,480 m, distance 7.7 km.",
+  "Утром поднимусь из Муродо на высоте 2 445 м на вершину Хакусана, Годзэнгаминэ, высотой 2 702 м. Затем через Муродо спущусь по тропе Сабо Синдо до Бэттодэай на высоте 1 260 м. Суммарный набор высоты составит 295 м, спуск — 1 480 м, а общая протяжённость пешего маршрута — 7,7 км.",
+  "In the morning I’ll climb from Murodo at 2,445 m to Gozengamine, the summit of Hakusan at 2,702 m. I’ll then descend via Murodo and the Sabo Shindo Trail to Bettodeai at 1,260 m. Cumulative ascent will be 295 m, descent 1,480 m, and total walking distance 7.7 km.",
   [
    "https://www.pref.ishikawa.lg.jp/hakusan/tozaninf/documents/5detailedsectionlist.pdf"
   ]
  ],
  "22": [
-  "Хагуро: ворота Дзуйсинмон → вершина (414 м), 2 446 ступеней. Перепад по данным турбюро ≈310 м, дистанция 3,5 км; суммарный набор и спуск не опубликованы.",
-  "Haguro: Zuishinmon Gate → summit (414 m), 2,446 steps. Elevation change approx. 310 m according to the tourist office, distance 3.5 km; cumulative ascent and descent not published.",
+  "От ворот Дзуйсинмон поднимусь по каменной лестнице из 2 446 ступеней к вершине Хагуро на высоте 414 м. По данным туристического бюро, перепад высот составляет около 310 м, а протяжённость маршрута — 3,5 км. Точный суммарный набор и спуск не опубликованы.",
+  "I’ll climb from Zuishinmon Gate up the 2,446 stone steps to the summit of Haguro at 414 m. According to the tourist office, the elevation change is about 310 m and the walking distance is 3.5 km. Exact cumulative ascent and descent are not published.",
   [
    "https://www.tsuruokacity.com/spot/7630"
   ]
  ],
  "23": [
-  "Гассан → Юдоно: 8-я станция (≈1 470 м) → вершина (1 984 м) → Сэнниндзава (≈900 м). Набор ≈550 м, спуск ≈1 050 м, дистанция 10,5 км.",
-  "Gassan → Yudono: 8th station (approx. 1,470 m) → summit (1,984 m) → Senninzawa (approx. 900 m). Ascent approx. 550 m, descent approx. 1,050 m, distance 10.5 km.",
+  "Начну восхождение на Гассан с восьмой станции на высоте около 1 470 м и поднимусь на вершину высотой 1 984 м. После этого спущусь к Сэнниндзава у подножия Юдоно на высоту около 900 м. За весь день суммарный набор высоты составит примерно 550 м, спуск — 1 050 м. Общая протяжённость пешего маршрута — 10,5 км.",
+  "I’ll start climbing Gassan from the eighth station at about 1,470 m and reach the summit at 1,984 m. I’ll then descend to Senninzawa at the foot of Yudono, at about 900 m. Over the day, cumulative ascent will be about 550 m and descent about 1,050 m. The total walking distance will be 10.5 km.",
   [
    "https://www.tsuruokacity.com/document/resources/dewasanzan_pdf/gassan/ENG.pdf"
   ]
  ],
  "24": [
-  "Юдоно: день у святилища, без запланированного восхождения; набор, спуск и дистанция зависят от согласованной программы.",
-  "Yudono: shrine day, no planned summit hike; ascent, descent and distance depend on the confirmed programme."
+  "Проведу день у святилища Юдоно без запланированного восхождения. Набор, спуск и протяжённость пешего маршрута будут зависеть от согласованной программы.",
+  "I’ll spend the day at Yudono Shrine with no planned summit hike. Elevation gain, descent and walking distance will depend on the confirmed programme."
  ],
  "25": [
-  "Юдоно → Тасоминка по Рокудзюригоэ: дистанция ≈9 км, перепад вниз ≈660 м; суммарный набор и спуск не опубликованы.",
-  "Yudono → Tasominka via Rokujurigoe: distance approx. 9 km, net elevation loss approx. 660 m; cumulative ascent and descent not published.",
+  "От Юдоно отправлюсь пешком по старой паломнической дороге Рокудзюригоэ до Тасоминка. Общая протяжённость пешего участка составит около 9 км, а перепад высот вниз — около 660 м. Точный суммарный набор и спуск не опубликованы.",
+  "I’ll walk from Yudono along the old Rokujurigoe pilgrimage road to Tasominka. The total walking distance will be about 9 km, with a net elevation loss of about 660 m. Exact cumulative ascent and descent are not published.",
   [
    "https://www.asahi-kankou.jp/pdf/course05-2.pdf"
   ]
