@@ -69,6 +69,100 @@ function villageNotes(n){
  }
  return {}
 }
+// Planned walking stages only; transport elevation changes are excluded.
+const walkingStages={
+ "3": [
+  "Фусими Инари — прогулка по храмовым тропам по возможности; набор, спуск и дистанция зависят от выбранного участка.",
+  "Fushimi Inari — optional shrine-trail walk; ascent, descent and distance depend on the section chosen."
+ ],
+ "5": [
+  "Фудзи: 5-я станция (2 305 м) → приют (около 3 100 м, если подтвердится). Набор не менее ≈800 м; суммарный спуск и километраж участка уточняются.",
+  "Fuji: 5th station (2,305 m) → hut (approx. 3,100 m, if confirmed). Ascent at least approx. 800 m; cumulative descent and section distance to be confirmed.",
+  [
+   "https://www.fujisan-climb.jp/en/comparison-of-routes/",
+   "https://en.fujiyoshida.net/spot/index.php?p=276"
+  ]
+ ],
+ "6": [
+  "Фудзи: приют (≈3 100 м) → Кэнгаминэ (3 776 м) → приют: набор и спуск не менее ≈680 м каждый. При спуске до 5-й станции в этот же день — спуск не менее ≈1 470 м. Точный километраж и суммарные перепады зависят от ночлега и обхода кратера.",
+  "Fuji: hut (approx. 3,100 m) → Kengamine (3,776 m) → hut: at least approx. 680 m of ascent and descent each. If descending to the 5th station the same day, descent is at least approx. 1,470 m. Exact distance and cumulative elevation change depend on lodging and the crater circuit.",
+  [
+   "https://www.fujisan-climb.jp/en/comparison-of-routes/",
+   "https://en.fujiyoshida.net/spot/index.php?p=276"
+  ]
+ ],
+ "7": [
+  "Фудзи: при второй ночи в приюте — спуск с ≈3 100 м до 2 305 м, перепад ≈795 м; суммарный набор, спуск и дистанция уточняются. Если спуск состоялся накануне, горного перехода нет.",
+  "Fuji: if staying a second night in the hut, descend from approx. 3,100 m to 2,305 m (approx. 795 m net loss); cumulative ascent, descent and distance to be confirmed. If the descent was the previous day, no mountain hike.",
+  [
+   "https://www.fujisan-climb.jp/en/comparison-of-routes/",
+   "https://en.fujiyoshida.net/spot/index.php?p=276"
+  ]
+ ],
+ "8": [
+  "Онтакэ: станция Иимори (2 150 м) → Кэнгаминэ (3 067 м) → Иимори. Набор ≈1 030 м, спуск ≈1 030 м, дистанция 7,8 км (при открытом маршруте).",
+  "Ontake: Iimori station (2,150 m) → Kengamine (3,067 m) → Iimori. Ascent approx. 1,030 m, descent approx. 1,030 m, distance 7.8 km (subject to trail access).",
+  [
+   "https://thejapanalps.com/route/mt-ontake/route-01/"
+  ]
+ ],
+ "10": [
+  "Муродо (2 450 м): подъём транспортом, не пешком. Дистанция, набор и спуск прогулки вокруг озера пока не рассчитаны.",
+  "Murodo (2,450 m): ascent by transport, not on foot. Distance, ascent and descent for the lake walk are not yet calculated."
+ ],
+ "11": [
+  "Татэяма: терминал Муродо (2 450 м) → Ояма (3 003 м) → терминал Муродо. Набор 590 м, спуск 590 м, дистанция 5,8 км (без подхода от приюта).",
+  "Tateyama: Murodo Terminal (2,450 m) → Oyama (3,003 m) → Murodo Terminal. Ascent 590 m, descent 590 m, distance 5.8 km (excluding the approach from the lodge).",
+  [
+   "https://www.pref.toyama.jp/documents/8174/01399294r08.pdf"
+  ]
+ ],
+ "17": [
+  "Хакусан, тропа Сабо Синдо: Бэттодэай (1 260 м) → Муродо (2 445 м). Набор 1 223 м, спуск 38 м, дистанция 5,4 км.",
+  "Hakusan, Sabo Shindo Trail: Bettodeai (1,260 m) → Murodo (2,445 m). Ascent 1,223 m, descent 38 m, distance 5.4 km.",
+  [
+   "https://www.pref.ishikawa.lg.jp/hakusan/tozaninf/documents/5detailedsectionlist.pdf"
+  ]
+ ],
+ "18": [
+  "Хакусан: Муродо (2 445 м) → Годзэнгаминэ (2 702 м) → Бэттодэай (1 260 м), спуск по Сабо Синдо. Набор 295 м, спуск 1 480 м, дистанция 7,7 км.",
+  "Hakusan: Murodo (2,445 m) → Gozengamine (2,702 m) → Bettodeai (1,260 m), via Sabo Shindo descent trail. Ascent 295 m, descent 1,480 m, distance 7.7 km.",
+  [
+   "https://www.pref.ishikawa.lg.jp/hakusan/tozaninf/documents/5detailedsectionlist.pdf"
+  ]
+ ],
+ "22": [
+  "Хагуро: ворота Дзуйсинмон → вершина (414 м), 2 446 ступеней. Перепад по данным турбюро ≈310 м, дистанция 3,5 км; суммарный набор и спуск не опубликованы.",
+  "Haguro: Zuishinmon Gate → summit (414 m), 2,446 steps. Elevation change approx. 310 m according to the tourist office, distance 3.5 km; cumulative ascent and descent not published.",
+  [
+   "https://www.tsuruokacity.com/spot/7630"
+  ]
+ ],
+ "23": [
+  "Гассан → Юдоно: 8-я станция (≈1 470 м) → вершина (1 984 м) → Сэнниндзава (≈900 м). Набор ≈550 м, спуск ≈1 050 м, дистанция 10,5 км.",
+  "Gassan → Yudono: 8th station (approx. 1,470 m) → summit (1,984 m) → Senninzawa (approx. 900 m). Ascent approx. 550 m, descent approx. 1,050 m, distance 10.5 km.",
+  [
+   "https://www.tsuruokacity.com/document/resources/dewasanzan_pdf/gassan/ENG.pdf"
+  ]
+ ],
+ "24": [
+  "Юдоно: день у святилища, без запланированного восхождения; набор, спуск и дистанция зависят от согласованной программы.",
+  "Yudono: shrine day, no planned summit hike; ascent, descent and distance depend on the confirmed programme."
+ ],
+ "25": [
+  "Юдоно → Тасоминка по Рокудзюригоэ: дистанция ≈9 км, перепад вниз ≈660 м; суммарный набор и спуск не опубликованы.",
+  "Yudono → Tasominka via Rokujurigoe: distance approx. 9 km, net elevation loss approx. 660 m; cumulative ascent and descent not published.",
+  [
+   "https://www.asahi-kankou.jp/pdf/course05-2.pdf"
+  ]
+ ]
+}
+function walkingStage(n){
+ const stage=walkingStages[n]
+ if(!stage) return ''
+ const sources=(stage[2]||[]).map((url,i)=>`<a target="_blank" rel="noopener noreferrer" href="${url}">${en?'Source':'Источник'}${stage[2].length>1?' '+(i+1):''}</a>`).join(' · ')
+ return `<p><strong>${en?'Walking route ·':'Пеший маршрут ·'}</strong> ${stage[en?1:0]}${sources?' · '+sources:''}</p>`
+}
 function showDay(n){
  const {url,label}=villageNotes(n)
  const visit=url?`<a target="_blank" rel="noopener noreferrer" href="${url}">${label}</a>`:''
@@ -78,7 +172,7 @@ function showDay(n){
  const chips=days.map((d,i)=>`<a href="${byDay(i)}" aria-label="${fmt(i)} · ${d[0]}" ${n===i?'aria-current="date"':''}><span>${fmt(i,{weekday:'short'})}</span><strong>${short(i)}</strong></a>`).join('')
  content.innerHTML=`<div class="heading"><h2>${en?'Daily itinerary':'Маршрут по дням'}</h2><div class="pager"><span>${en?'Day':'День'} ${n+1} ${en?'of':'из'} 28</span><button aria-label="${en?'Previous day':'Предыдущий день'}" ${!n?'disabled':''} id="prev">${prev}</button><button aria-label="${en?'Next day':'Следующий день'}" ${n===27?'disabled':''} id="next">${next}</button></div></div>
  <div class="rail">${chips}</div>
- <article class="story">${photo(p,n)}<div class="storycopy"><div class="meta">${fmt(n)} · ${type}</div><h2>${name}</h2><div class="city">${pin}${title}${peak<0?'':' · '+elevation(peak)}</div><p>${body}</p>${stays[n][0]?`<p><strong>${overnightLabel(n)} ·</strong> ${stays[n][en?1:0]}</p>`:''}<div class="links"><a href="${linkToMap(m)}">${en?'View on route map':'На схеме маршрута'}</a><a target="_blank" rel="noreferrer" href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(where+(en?', Japan':', Япония'))}">${en?'Google Maps':'Google Карты'}</a>${visit}</div></div></article>`
+ <article class="story">${photo(p,n)}<div class="storycopy"><div class="meta">${fmt(n)} · ${type}</div><h2>${name}</h2><div class="city">${pin}${title}${peak<0?'':' · '+elevation(peak)}</div><p>${body}</p>${walkingStage(n)}${stays[n][0]?`<p><strong>${overnightLabel(n)} ·</strong> ${stays[n][en?1:0]}</p>`:''}<div class="links"><a href="${linkToMap(m)}">${en?'View on route map':'На схеме маршрута'}</a><a target="_blank" rel="noreferrer" href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(where+(en?', Japan':', Япония'))}">${en?'Google Maps':'Google Карты'}</a>${visit}</div></div></article>`
  const rail=content.querySelector('.rail'),selected=rail.querySelector('[aria-current]')
  rail.scrollLeft=selected.offsetLeft-rail.clientWidth/2+selected.offsetWidth/2
  document.getElementById('prev').onclick=()=>location.hash=byDay(n-1)
